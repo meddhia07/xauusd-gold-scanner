@@ -307,45 +307,8 @@ The authors are not responsible for trading losses resulting from the use of thi
 This project is licensed under the MIT License - see below:
 
 ```
-MIT License
 
-Copyright (c) 2025 Dhia
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-```
-
----
-
-## 📞 Support & Contact
-
-For issues, questions, or suggestions:
-- **GitHub Issues:** [Create an Issue](https://github.com/dhia5555/xauusd-gold-scanner/issues)
-- **Telegram:** Send a message to [@dhia5555](https://t.me/dhia5555)
-
----
-
-## 🎉 Acknowledgments
-
-Built with:
-- [MetaTrader5-Python](https://github.com/khramkov/MetaTrader5)
-- [pandas](https://pandas.pydata.org/) - Data analysis
-- [pandas-ta](https://github.com/twopirllc/pandas-ta) - Technical analysis
-- [python-dotenv](https://github.com/theskumar/python-dotenv) - Environment variables
-- [requests](https://requests.readthedocs.io/) - HTTP library
-
----
 
 **Last Updated:** April 1, 2025  
 **Version:** 1.0.0  
